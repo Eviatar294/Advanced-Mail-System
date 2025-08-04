@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="app_primary">#FF4F46E5</color>
+    <color name="app_primary_dark">#FF3730A3</color>
+    
+    <!-- Compose Activity Colors - Light mode -->
+    <color name="compose_background">#F8F9FA</color>
+    <color name="compose_card_background">#FFFFFF</color>
+    <color name="compose_action_bar_background">#FFFFFF</color>
+    <color name="compose_divider">#E0E0E0</color>
+    <color name="compose_label_text">#546E7A</color>
+    <color name="compose_hint_text">#78909C</color>
+    <color name="compose_input_text">#000000</color>
+    <color name="compose_delete_text">#D32F2F</color>
+    
+    <!-- Mail item colors - Light mode -->
+    <color name="mail_background">#FFFFFF</color>
+    <color name="mail_divider">#F0F0F0</color>
+    <color name="mail_unread_text">#000000</color>
+    <color name="mail_unread_subject">#000000</color>
+    <color name="mail_preview_text">#757575</color>
+    <color name="mail_read_all">#757575</color>
+    <color name="mail_draft_text">#D32F2F</color>
+    
+    <!-- Label Chip Colors -->
+    <color name="chip_background_color">#F5F5F5</color>
+    <color name="chip_background_start">#F8F9FA</color>
+    <color name="chip_background_end">#E9ECEF</color>
+    <color name="chip_border_color">#DEE2E6</color>
+    <color name="chip_text_color">#495057</color>
+    <!-- Profile dialog colors -->
+    <color name="profile_picture_background">#F5F5F5</color>
+    
+    <!-- Search bar colors -->
+    <color name="search_wrapper_background">#F0F4F8</color>
+    <color name="search_wrapper_border">#E2E8F0</color>
+    
+    <!-- Light theme specific colors -->
+    <color name="navigation_icon_tint">#000000</color>
+    <color name="profile_icon_tint">#666666</color>
+    <color name="action_icon_tint">#000000</color>
+    <color name="menu_icon_tint">#000000</color>
+    <color name="sender_avatar_tint">#888888</color>
+    
+    <!-- Dialog colors - Light mode -->
+    <color name="dialog_background">#FFFFFF</color>
+    <color name="dialog_text_color">#000000</color>
+    <color name="dialog_button_text">#4F46E5</color>
+</resources>
